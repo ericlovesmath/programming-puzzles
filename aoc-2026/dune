@@ -1,0 +1,41 @@
+(executable
+ (name day01)
+ (modules day01)
+ (libraries core)
+ (preprocess (pps ppx_jane)))
+
+(executable
+ (name day02)
+ (modules day02)
+ (libraries core)
+ (preprocess (pps ppx_jane)))
+
+(executable
+ (name day03)
+ (modules day03)
+ (libraries core)
+ (preprocess (pps ppx_jane)))
+
+(executable
+ (name day04)
+ (modules day04)
+ (libraries core)
+ (preprocess (pps ppx_jane)))
+
+(executable
+ (name day05)
+ (modules day05)
+ (libraries core)
+ (preprocess (pps ppx_jane)))
+
+(executable
+ (name day06)
+ (modules day06)
+ (libraries core)
+ (preprocess (pps ppx_jane)))
+
+(executable
+ (name day07)
+ (modules day07)
+ (libraries core)
+ (preprocess (pps ppx_jane)))
