@@ -24,6 +24,13 @@
               shapely
             ]
           ))
+          (haskellPackages.ghcWithPackages (
+            pkgs: with pkgs; [
+              linear
+              search-algorithms
+              split
+            ]
+          ))
         ];
       };
     };
