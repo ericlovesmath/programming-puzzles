@@ -10,19 +10,21 @@
       pkgs = nixpkgs.legacyPackages.${system};
     in
     {
-      devShells.${system}.default =
-        pkgs.mkShell {
-          packages = [
-            pkgs.uiua
-            pkgs.pypy3
-            (pkgs.python3.withPackages (pkgs: with pkgs; [
+      devShells.${system}.default = pkgs.mkShell {
+        packages = with pkgs; [
+          swi-prolog
+          uiua
+          pypy3
+          (python3.withPackages (
+            pkgs: with pkgs; [
               pandas
               numpy
               networkx
               z3-solver
               shapely
-            ]))
-          ];
-        };
+            ]
+          ))
+        ];
+      };
     };
 }
